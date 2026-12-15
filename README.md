@@ -79,3 +79,7 @@ Or omit `agents` to run every agent in the account linked to the API key:
 ## Outputs
 
 `total`, `passed`, `failed` — test-case counts across all agents.
+
+## License
+
+This project is licensed under the [GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0). See [LICENSE](LICENSE).
